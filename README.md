@@ -32,5 +32,5 @@
 | 20.10.2026 | [PDF](./homeWork/homework%2020.10.pdf) | - | 
 | 02.12.2026 | [PDF](./полученая%20пр/пр_ветки%20и%20pull%20request.pdf) | - |
 | 05.12.2026 | [PDF](./homeWork/дз%2005.12.pdf) | [PDF](./completed%20homework/completed%20homework%2005.12.pdf) |
-| 13.12.2026 |  |  |
+| 13.12.2026 | - | - |
 | 16.12.2026 | [PDF](./полученая%20пр/пр%202%2016.12.pdf) | [DOCX](./prakticheskaya%20rabota/pr%202%2016.12.docx) |
