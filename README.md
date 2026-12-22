@@ -24,7 +24,7 @@
 
 | Дата | Задание | Выполненная работа |
 | --- | --- | --- |
-| 08.09.2026 |  (https://github.com/laitik666/vvedenie-v-specialnost/blob/main/homeWork/homework%2008.09.pdf).|  |
+| 08.09.2026 | [PDF]  (https://github.com/laitik666/vvedenie-v-specialnost/blob/main/homeWork/homework%2008.09.pdf).|  |
 | 13.09.2026 |  |  |
 | 20.09.2026 |  | — |
 | 23.09.2026 |  |  |
