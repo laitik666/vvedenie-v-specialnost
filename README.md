@@ -20,16 +20,16 @@
 
 ## Домашние задания
 
-Все [задания](https://github.com/laitik666/vvedenie-v-specialnost/tree/main/homeWork) и [выполненные работы](https://github.com/laitik666/vvedenie-v-specialnost/tree/main/completed%20homework).собраны в отдельных папках. Прочерк означает, что в папке домашних работ нет файла за эту дату.
+Все [задания](https://github.com/laitik666/vvedenie-v-specialnost/tree/main/homeWork) и [выполненные работы](https://github.com/laitik666/vvedenie-v-specialnost/tree/main/completed%20homework) собраны в отдельных папках. Прочерк означает, что в папке домашних работ нет файла за эту дату.
 
 | Дата | Задание | Выполненная работа |
 | --- | --- | --- |
-| 08.09.2026 |  |  |
-| 13.09.2026 |  |  |
-| 20.09.2026 |  |  |
+| 08.09.2026 |  | [TXT](./completed%20homework/completed%20homework%20%2008.09.txt) |
+| 13.09.2026 |  | [PDF](./completed%20homework/completed%20homework%2013.09.pdf) |
+| 20.09.2026 |  | [PNG](./completed%20homework/completed%20homework%2020.09.png) |
 | 23.09.2026 |  |  |
 | 04.10.2026 |  |  |
 | 20.10.2026 |  |  |
 | 02.12.2026 |  |  |
-| 05.12.2026 |  |  |
-| 13.12.2026 
+| 05.12.2026 |  | [PDF](./completed%20homework/completed%20homework%2005.12.pdf) |
+| 13.12.2026 |  |  |
