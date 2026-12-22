@@ -20,16 +20,17 @@
 
 ## Домашние задания
 
-Все [задания](https://github.com/laitik666/vvedenie-v-specialnost/tree/main/homeWork) и [выполненные работы](https://github.com/laitik666/vvedenie-v-specialnost/tree/main/completed%20homework) собраны в отдельных папках. Прочерк означает, что в папке домашних работ нет файла за эту дату.
+Все [задания](https://github.com/laitik666/vvedenie-v-specialnost/tree/main/homeWork) и [выполненные работы](https://github.com/laitik666/vvedenie-v-specialnost/tree/main/completed%20homework) собраны в отдельных папках. Для практических заданий ссылки ведут в папки с полученными и выполненными практическими работами. Пустая ячейка означает, что соответствующего файла в репозитории пока нет.
 
 | Дата | Задание | Выполненная работа |
 | --- | --- | --- |
-| 08.09.2026 |  | [TXT](./completed%20homework/completed%20homework%20%2008.09.txt) |
-| 13.09.2026 |  | [PDF](./completed%20homework/completed%20homework%2013.09.pdf) |
-| 20.09.2026 |  | [PNG](./completed%20homework/completed%20homework%2020.09.png) |
-| 23.09.2026 |  |  |
-| 04.10.2026 |  |  |
-| 20.10.2026 |  |  |
-| 02.12.2026 |  |  |
-| 05.12.2026 |  | [PDF](./completed%20homework/completed%20homework%2005.12.pdf) |
+| 08.09.2026 | [PDF](./homeWork/homework%2008.09.pdf) | [TXT](./completed%20homework/completed%20homework%20%2008.09.txt) |
+| 13.09.2026 | [PDF](./homeWork/homework%2013.09.pdf) | [PDF](./completed%20homework/completed%20homework%2013.09.pdf) |
+| 20.09.2026 | [PPTX](./homeWork/homework%2020.09.pptx) | [PNG](./completed%20homework/completed%20homework%2020.09.png) |
+| 23.09.2026 | [PDF](./полученая%20пр/пр1_%E2%84%961%2023.09.pdf) |  |
+| 04.10.2026 | [PDF](./полученая%20пр/пр1_%E2%84%962%2004.10.pdf) | [PNG](./prakticheskaya%20rabota/пр1_%E2%84%962%20выполненая%2004.10.png) |
+| 20.10.2026 | [PDF](./homeWork/homework%2020.10.pdf) |  |
+| 02.12.2026 | [PDF](./полученая%20пр/пр_ветки%20и%20pull%20request.pdf) |  |
+| 05.12.2026 | [PDF](./homeWork/дз%2005.12.pdf) | [PDF](./completed%20homework/completed%20homework%2005.12.pdf) |
 | 13.12.2026 |  |  |
+| 16.12.2026 | [PDF](./полученая%20пр/пр%202%2016.12.pdf) | [DOCX](./prakticheskaya%20rabota/pr%202%2016.12.docx) |
