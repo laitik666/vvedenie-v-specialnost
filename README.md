@@ -20,7 +20,7 @@
 
 ## Домашние задания
 
-Все [задания](https://github.com/laitik666/vvedenie-v-specialnost/tree/main/homeWork) и [выполненные работы] ( собраны в отдельных папках. Прочерк означает, что в папке домашних работ нет файла за эту дату.
+Все [задания](https://github.com/laitik666/vvedenie-v-specialnost/tree/main/homeWork) и [выполненные работы](https://github.com/laitik666/vvedenie-v-specialnost/tree/main/completed%20homework).собраны в отдельных папках. Прочерк означает, что в папке домашних работ нет файла за эту дату.
 
 | Дата | Задание | Выполненная работа |
 | --- | --- | --- |
